@@ -1,0 +1,5 @@
+{
+  "name": "LiveAid",
+  "description": "Real-Time Crisis Intelligence Agent for emergency assistance and medical guidance.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"]
+}
